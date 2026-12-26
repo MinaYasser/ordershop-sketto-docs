@@ -11,6 +11,10 @@
 
 ## 2. طبقات الباك اند (`ASP.NET Core 8`)
 
+<p align="center">
+  <img src="../assets/architecture-diagram.jpg" alt="OrderShop System Architecture" width="100%" />
+</p>
+
 ```mermaid
 flowchart TB
     API["API Layer<br/>Controllers, Guards, Rate Limiting, SEO, Webhooks"]
