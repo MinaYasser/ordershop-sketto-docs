@@ -10,8 +10,9 @@
 
 **نواة تجارة إلكترونية ونقاط بيع وإدارة عمليات مؤسسية (Single-Tenant Modular Monolith)**
 <br />
-النسخة المطبَّقة حالياً: **Sketto Coffee**
+تم التطوير بواسطة [**Minova Enterprise**](https://minovaenterprise.com/) — النسخة المطبَّقة حالياً: **Sketto Coffee**
 
+[![Built by](https://img.shields.io/badge/Built%20by-Minova%20Enterprise-F59E0B?style=for-the-badge)](https://minovaenterprise.com/)
 [![Backend](https://img.shields.io/badge/Backend-ASP.NET%20Core%208-512BD4?style=for-the-badge)](docs/ARCHITECTURE.md)
 [![Frontend](https://img.shields.io/badge/Frontend-Flutter%20(Web%20SPA%20%7C%20Android%20%7C%20iOS)-02569B?style=for-the-badge)](docs/ARCHITECTURE.md)
 [![Database](https://img.shields.io/badge/Database-PostgreSQL%2017-336791?style=for-the-badge)](docs/ARCHITECTURE.md)
@@ -136,6 +137,14 @@
 
 ---
 
-## ملاحظة حول الخصوصية
+## المطوّر والخصوصية
+
+تم تصميم وتطوير منصة **OrderShop** بواسطة [**Minova Enterprise**](https://minovaenterprise.com/).
 
 هذا المستودع مخصص **للتوثيق فقط (Documentation-Only)** ولا يحتوي على أي كود مصدري أو كلمات مرور أو مفاتيح تشغيل أو عناوين داخلية.
+
+---
+
+<div align="center">
+  تم التطوير بواسطة <a href="https://minovaenterprise.com/"><strong>Minova Enterprise</strong></a>
+</div>
